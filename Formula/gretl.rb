@@ -1,8 +1,8 @@
 class Gretl < Formula
   desc "Control local services by name or port number"
   homepage "https://gretl.dev"
-  url "https://registry.npmjs.org/@gretl/cli/-/cli-1.0.2.tgz"
-  sha256 "72e6667b8552a32e549a614808c7b5708929332642b779c9023ff9fd1a48138b"
+  url "https://registry.npmjs.org/@gretl/cli/-/cli-1.0.4.tgz"
+  sha256 "2fd87d8429b8aa58e2d043df850646ccb81761375cc2788adef889349aa4f9c3"
   license "MIT"
 
   depends_on "node"
@@ -13,6 +13,6 @@ class Gretl < Formula
   end
 
   test do
-    assert_match "gretl", shell_output("#{bin}/gretl --version 2>&1", 1)
+    assert_match "gretl", shell_output("#{bin}/gr --help 2>&1")
   end
 end
